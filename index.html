@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Traffic Signal Optimizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">🚦 SMART TRAFFIC SYSTEM</div>
+      <h1>Traffic Signal Optimizer</h1>
+      <p>Enter traffic data for each lane. Emergency vehicles always receive the highest priority.</p>
+    </header>
+
+    <section class="card">
+      <h2>Enter Traffic Data</h2>
+      <div id="lanes" class="lane-grid"></div>
+      <button id="optimizeBtn" class="primary-btn">⚡ Calculate & Optimize</button>
+    </section>
+
+    <section id="statusSection" class="card hidden">
+      <h2>Current Traffic Status</h2>
+      <div id="statusGrid" class="result-grid"></div>
+    </section>
+
+    <section id="sequenceSection" class="card hidden">
+      <h2>🟢 Traffic Clearance Sequence</h2>
+      <div id="sequence"></div>
+    </section>
+
+    <footer>Smart Traffic Signal Optimizer • GitHub Pages</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
